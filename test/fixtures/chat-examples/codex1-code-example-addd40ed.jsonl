@@ -1,0 +1,5 @@
+{"timestamp": "2026-01-02T15:00:00.000Z", "type": "session_meta", "payload": {"id": "addd40ed-9578-453b-88a1-192fbd59435a", "timestamp": "2026-01-02T15:00:00.000Z", "cwd": "/workspace/example", "originator": "codex-tui", "cli_version": "0.130.0", "source": "cli", "model_provider": "openai"}}
+{"timestamp": "2026-01-02T15:01:00.000Z", "type": "response_item", "payload": {"type": "message", "role": "user", "content": [{"type": "input_text", "text": "Write a Python function that doubles a number."}]}}
+{"timestamp": "2026-01-02T15:01:00.000Z", "type": "event_msg", "payload": {"type": "user_message", "message": "Write a Python function that doubles a number."}}
+{"timestamp": "2026-01-02T15:02:00.000Z", "type": "response_item", "payload": {"type": "message", "role": "assistant", "content": [{"type": "output_text", "text": "```python\ndef double(x):\n    return 2 * x\n```"}]}}
+{"timestamp": "2026-01-02T15:02:00.000Z", "type": "event_msg", "payload": {"type": "agent_message", "message": "```python\ndef double(x):\n    return 2 * x\n```"}}
